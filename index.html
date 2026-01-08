@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>Lumoon塔羅占卜師</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌙 Lumoon塔羅占卜師</h1>
+        <p>指引你人生的方向</p>
+    </header>
+    <p>
+    <a href="https://www.instagram.com/lumoon.tw" 
+       target="_blank" 
+       class="ig-btn">
+       前往 Instagram
+    </a>
+</p>
+
+    <section class="services">
+        <h2>✨ 占卜服務</h2>
+        <ul>
+            <li>💖 愛情塔羅占卜</li>
+            <li>💼 事業與工作解析</li>
+            <li>📚 學業與考試指引</li>
+            <li>🌈 人生方向建議</li>
+        </ul>
+<section class="tarot">
+    <h2>今日塔羅抽牌</h2>
+    <div class="card-container">
+        <div class="card" onclick="flipCard()">
+            <!-- 牌背圖片 -->
+            <div class="front">
+                <img src="pa.jpg" alt="塔羅牌背面" style="width:100%; border-radius:10px;">
+            </div>
+            <!-- 翻牌後的牌面由 JS 塞入 -->
+            <div class="back" id="cardBack"></div>
+        </div>
+    </div>
+    <p id="cardResult"></p>
+</section>
+
+
+    <section class="contact">
+        <h2>📩 預約占卜</h2>
+        <form>
+            <input type="text" placeholder="你的名字" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="想詢問的問題"></textarea>
+            <button type="submit">送出預約</button>
+        </form>
+    </section>
+    <footer>
+        <p> 2026 Lumoon塔羅占卜師</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
